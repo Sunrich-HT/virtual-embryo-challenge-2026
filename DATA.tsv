@@ -1,0 +1,13 @@
+path	bytes	sha256	source
+released/T1/E10.5_RNA.h5ad	647176723	974e04e7fe64fb96142f17994a9678d4cebd4f1868dec4de034eda4245b7dd6c	VEC 2026 release (T1 validation stage E10.5)
+released/T2/E7.5.h5ad	94538489	e8e47255ddeca96d5604c7cd4923bbf27765c24bc6a3cd44e800cd6ea05a7d54	VEC 2026 release (T2 validation embryo E7.5)
+released/T2/E8.0.h5ad	117703446	17530e23fbfa6a139ff68d0353a489d83790f5b60f036b7d2f58303a1ff8a810	VEC 2026 release (T2 training embryo E8.0)
+released/T2/E8.5.h5ad	85209108	41c76db18bfaa92c1d66f8220ec5fbb6d6acccb0a6b78241f40080a3096d37db	VEC 2026 release (wild-type E8.5, validation)
+released/T2/E8.75.h5ad	83750668	149ab6df7c99ad85046c8aebebcf0c43689b3720c59ffb7cc550edcf2f13a83c	VEC 2026 release (wild-type E8.75, training)
+released/T2/E10.5.h5ad	484175760	d6b37967f9cf3533091964cd07421c48a5c7c04628e9321123a426cb2a9c7e8b	VEC 2026 release (T2 heart specimen E10.5, validation)
+panels/T1__test.genes.txt	244808	2aeae4cd284933956242bbc9c5ab4f565c1d2acc7cc3fd3037977e4bce8be4bf	VEC 2026 board panel, T1 test (32,285 genes)
+panels/T2__heart__test_extrap.genes.txt	3008	bf40079bfb50c78d9360905156bd7fd8b39e711ad0cc44866e6dac3f7e9999fa	VEC 2026 board panel, T2 heart test (500 genes)
+panels/T2__embryo__val_interp.genes.txt	2993	e20f726e623e04af289b434277187002150dbd5699a3ed09f5babfb633eddee7	VEC 2026 board panel, T2 embryo (498 genes)
+public/GSM8394736_Wildtype_raw_feature_bc_matrix.h5	173007368	684f31c2f2fdbf3eb7207439f868a076d405462b65b34155219d0249a68f3a3a	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8394nnn/GSM8394736/suppl/GSM8394736_Wildtype_raw_feature_bc_matrix.h5
+public/GSM8394736_Wildtype_per_barcode_metrics.csv.gz	19625060	2b6e2e5e4773067c5ced9bef0efb67c5dd72140c90bd11221334c88a852bf954	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8394nnn/GSM8394736/suppl/GSM8394736_Wildtype_per_barcode_metrics.csv.gz
+public/heartmat_287a43aa_a1bd_41bd_925e_0ac43fdb1228.h5ad	315999000	9bde86992310e3b833b5c185ae6d12a8a04337d240d4aa2fadd57e51d59f4329	CELLxGENE dataset 287a43aa-a1bd-41bd-925e-0ac43fdb1228 (HeartMat, GEO GSE150817)
